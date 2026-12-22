@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (targetElement) {
                 window.scrollTo({
                     top: targetElement.offsetTop - 70,
-                    behavior: 'smooth'
+                    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
                 });
             }
         });

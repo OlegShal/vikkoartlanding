@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://lessons.vikkoart.me/</loc>
-    <lastmod>2026-04-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
 
@@ -12,7 +12,7 @@
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/Vikkoart.webp</image:loc>
       <image:title>Vikko.Art — логотип художніх курсів</image:title>
-      <image:caption>Vikko.Art — індивідуальні уроки малювання у Бучі, Ірпіні та Бородянці</image:caption>
+      <image:caption>Vikko.Art — індивідуальні уроки малювання у Бучі, Ірпені та Бородянці</image:caption>
     </image:image>
 
     <!-- Hero photo -->
@@ -25,43 +25,43 @@
     <!-- Architecture sketches -->
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/arch1.webp</image:loc>
-      <image:title>Архітектурний скетч — академічна база</image:title>
+      <image:title>Архітектурний проєкт інтер'єру з ручною подачею — уроки малювання для дорослих у Бучі</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/arch2.webp</image:loc>
-      <image:title>Архітектурний малюнок — художня освіта</image:title>
+      <image:title>Академічний малюнок архітектурного рельєфу — курси живопису в Ірпені</image:title>
     </image:image>
 
     <!-- Sketches -->
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/sketch1.webp</image:loc>
-      <image:title>Скетч — урок скетчингу Vikko.Art</image:title>
+      <image:title>Портретний скетч кольоровим олівцем — уроки скетчингу в Бучі, Vikko.Art</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/sketch2.webp</image:loc>
-      <image:title>Архітектурний скетч олівцем</image:title>
+      <image:title>Скетч лінером: художниця за мольбертом — індивідуальні уроки малювання</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/sketch3.webp</image:loc>
-      <image:title>Міський скетч — навчання малюванню</image:title>
+      <image:title>Скетч оси лінером — уроки графіки та скетчингу в Бучі</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/sketch4.webp</image:loc>
-      <image:title>Пейзажний скетч — курси малювання</image:title>
+      <image:title>Скетч лінером: торт і напій — індивідуальні курси малювання в Ірпені</image:title>
     </image:image>
 
     <!-- Custom work -->
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/custom1.webp</image:loc>
-      <image:title>Кастомізація одягу розписом — Vikko.Art</image:title>
+      <image:title>Брелоки з ручним розписом — кастомізація аксесуарів, Vikko.Art</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/custom2.webp</image:loc>
-      <image:title>Розпис кросівок — авторська кастомізація</image:title>
+      <image:title>Футболки з ручним розписом: Дедпул і Тарас Шевченко — кастомізація одягу, Vikko.Art</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lessons.vikkoart.me/raw/custom3.webp</image:loc>
-      <image:title>Кастомізація сумки — унікальний розпис</image:title>
+      <image:title>Парна мініатюра «Соняшники» з ручним розписом — авторська кастомізація, Vikko.Art</image:title>
     </image:image>
 
     <!-- Exhibitions -->
