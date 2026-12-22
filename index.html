@@ -11,9 +11,9 @@
     <!-- ═══════════════════════════════════════════
          PRIMARY SEO
     ═══════════════════════════════════════════ -->
-    <title>Vikko.Art — Художні курси та майстер-класи | Буча, Ірпінь, Бородянка</title>
+    <title>Уроки малювання в Бучі, Ірпені та Бородянці — Vikko.Art</title>
     <meta name="description"
-        content="Індивідуальні уроки малювання для дітей та дорослих у Бучі, Ірпені та Бородянці. Скетчинг, акварель, олівець, digital-art. Перше знайомство — безкоштовно. Вікторія Vikko.Art">
+        content="Індивідуальні уроки малювання вдома в Бучі, Ірпені та Бородянці для дітей від 10 років і дорослих. Від 400 грн/год. Перше знайомство — безкоштовно.">
     <meta name="keywords"
         content="уроки малювання Буча, художник Ірпінь, уроки малювання Бородянка, курси живопису, скетчинг, акварель, digital art, art lessons Ukraine, Vikko Art, індивідуальне навчання малюванню">
     <meta name="author" content="Вікторія — Vikko.Art">
@@ -25,7 +25,7 @@
     ═══════════════════════════════════════════ -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lessons.vikkoart.me/">
-    <meta property="og:title" content="Vikko.Art — Художні курси для дітей та дорослих">
+    <meta property="og:title" content="Уроки малювання для дітей та дорослих — Vikko.Art">
     <meta property="og:description"
         content="Індивідуальні уроки малювання у Бучі, Ірпені та Бородянці. Скетчинг, акварель, олівець, digital-art. Твій темп. Твій стиль. Твоя повна свобода.">
     <!-- Specifically cropped horizontal image for SEO previews (1200x675) -->
@@ -40,7 +40,7 @@
          TWITTER / X CARD
     ═══════════════════════════════════════════ -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Vikko.Art — Художні курси для дітей та дорослих">
+    <meta name="twitter:title" content="Уроки малювання для дітей та дорослих — Vikko.Art">
     <meta name="twitter:description"
         content="Індивідуальні уроки малювання у Бучі, Ірпені та Бородянці. Твій темп. Твій стиль. Твоя повна свобода.">
     <meta name="twitter:image" content="https://lessons.vikkoart.me/raw/og-image.webp">
@@ -153,16 +153,17 @@
           "url": "https://lessons.vikkoart.me/",
           "name": "Vikko Art",
           "alternateName": "Vikko.Art",
-          "description": "Художні курси та майстер-класи для дітей і дорослих",
+          "description": "Індивідуальні уроки малювання для дітей і дорослих",
           "inLanguage": "uk"
         },
         {
           "@type": "WebPage",
           "@id": "https://lessons.vikkoart.me/#webpage",
           "url": "https://lessons.vikkoart.me/",
-          "name": "Vikko.Art — Художні курси та майстер-класи | Буча, Ірпінь, Бородянка",
+          "name": "Уроки малювання в Бучі, Ірпені та Бородянці — Vikko.Art",
           "description": "Індивідуальні уроки малювання для дітей та дорослих у Бучі, Ірпені та Бородянці.",
           "isPartOf": { "@id": "https://lessons.vikkoart.me/#website" },
+          "about": { "@id": "https://lessons.vikkoart.me/#business" },
           "inLanguage": "uk"
         },
         {
@@ -183,12 +184,11 @@
         {
           "@type": "LocalBusiness",
           "@id": "https://lessons.vikkoart.me/#business",
-          "name": "Vikko.Art — Художні курси",
+          "name": "Vikko.Art — уроки малювання",
           "description": "Індивідуальні уроки малювання: скетчинг, акварель, живопис, digital-art для дітей та дорослих у Бучі, Ірпені та Бородянці.",
           "url": "https://lessons.vikkoart.me/",
           "logo": "https://lessons.vikkoart.me/raw/Vikkoart.webp",
           "image": "https://lessons.vikkoart.me/raw/i.webp",
-          "telephone": "",
           "geo": {
             "@type": "GeoCoordinates",
             "latitude": "50.5480",
@@ -228,8 +228,13 @@
           },
           "offers": {
             "@type": "Offer",
-            "price": "400",
-            "priceCurrency": "UAH",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "400",
+              "priceCurrency": "UAH",
+              "unitCode": "HUR",
+              "unitText": "година"
+            },
             "availability": "https://schema.org/InStock"
           }
         },
@@ -245,8 +250,13 @@
           },
           "offers": {
             "@type": "Offer",
-            "price": "500",
-            "priceCurrency": "UAH",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "500",
+              "priceCurrency": "UAH",
+              "unitCode": "HUR",
+              "unitText": "година"
+            },
             "availability": "https://schema.org/InStock"
           }
         },
@@ -258,23 +268,23 @@
               "name": "Чи потрібно купувати матеріали для першого заняття?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ні, на перше заняття (адаптацію) я надаю всі необхідні базові матеріали. Далі ми визначимо ваш улюблений напрямок і я допоможу зібрати персональний набір."
+                "text": "Ні, на перше заняття я можу взяти необхідні базові матеріали. Далі, коли ми визначимо ваш улюблений напрямок (акварель, скетчинг чи digital), я допоможу зібрати правильний та бюджетний персональний набір."
               }
             },
             {
               "@type": "Question",
-              "name": "Чи підходять заняття для дорослих без жодного досвіду?",
+              "name": "Чи підходять заняття для дорослих без досвіду?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Абсолютно! Більшість моїх дорослих учнів починають з нуля. Ми працюватимемо у вашому темпі — без стресу та нудних лекцій."
+                "text": "Абсолютно! Більшість моїх дорослих учнів починають з нуля. Головне — це ваше бажання. Ми працюватимемо у вашому темпі: без суворої критики, стресу та скучних гіпсових голів."
               }
             },
             {
               "@type": "Question",
-              "name": "Де проходять заняття?",
+              "name": "Де проходять уроки малювання?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Заняття проходять у вас вдома (Буча, Ірпінь, Бородянка та найближчі райони). Це дозволяє вам навчатися в максимально комфортній атмосфері."
+                "text": "Заняття проходять у вас вдома (у Бучі, Ірпені або Бородянці). Вам не потрібно витрачати час на дорогу — ви навчаєтесь у своїй найкомфортнішій та розслабленій атмосфері."
               }
             }
           ]
@@ -363,7 +373,7 @@
             </div>
 
             <div class="hero-cta-block text-center mt-3">
-                <h3 class="highlight-quote">Твій темп. Твій стиль. Твоя повна свобода.</h3>
+                <p class="highlight-quote">Твій темп. Твій стиль. Твоя повна свобода.</p>
                 <a href="#contact" class="btn primary-btn pulse-anim">ПОЧАТИ ТВОРЧИЙ ШЛЯХ</a>
             </div>
         </section>
